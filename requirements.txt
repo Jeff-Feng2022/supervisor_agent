@@ -1,0 +1,10 @@
+langgraph
+langgraph-supervisor
+langchain-tavily
+langchain-core
+langchain-deepseek
+python-dotenv
+fastapi
+uvicorn
+pydantic
+mlflow

@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/Zhi-F/repo/supervisor_agent/mlruns/321536849381619779/93122851ab4743778c2e2a5f2029469f/artifacts
+end_time: 1762338552258
+entry_point_name: ''
+experiment_id: '321536849381619779'
+lifecycle_stage: active
+run_id: 93122851ab4743778c2e2a5f2029469f
+run_name: demo_4dda1165_1762338536
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762338537099
+status: 3
+tags: []
+user_id: Zhi-F
